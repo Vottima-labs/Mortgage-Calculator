@@ -1,1 +1,137 @@
-/* Add your custom css here */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 5px 10px 10px 10px;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to bottom, rgb(119, 177, 243), white);
+  border: 2px solid black;
+  border-radius: 14px;
+}
+
+
+/* ---------- TITLE ---------- */
+
+.Title {
+  text-align: center;
+  margin: 5px;
+  margin-bottom: 30px;
+  background-color:  rgb(119, 177, 243);
+  border: 2px solid black;
+  border-radius: 14px;
+  color: black;
+}
+
+
+/* ---------- CALCULATOR ---------- */
+
+.userInputs {
+  width: 90%;
+  max-width: 450px;
+  margin: 0 auto;
+
+  padding: 30px;
+
+  background-color: white;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+
+/* ---------- FORM SECTIONS ---------- */
+
+.userInputs section {
+  margin-bottom: 20px;
+}
+
+.userInputs label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+
+/* ---------- INPUTS ---------- */
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 0px 0px 0px 20px;
+}
+
+.inputWrapper input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 20px 20px;
+}
+
+.inputPrefix,
+.inputSuffix {
+    font-weight: bold;
+    padding: 0 20px;
+}
+
+
+.balanceNum,
+.rateNum,
+#term {
+  width: 100%;
+  padding: 12px;
+
+  font-size: 16px;
+
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.balanceNum:focus,
+.rateNum:focus,
+#term:focus {
+  outline: 2px solid #555;
+}
+
+/* ---------- CALCULATE BUTTON ---------- */
+
+.submitButton {
+  width: 100%;
+
+  padding: 12px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border: 2px solid black;
+  border-radius: 7px;
+
+  cursor: pointer;
+  color: black;
+  background-color: rgb(11, 149, 223);
+}
+
+.submitButton:hover {
+  opacity: 0.8;
+}
+
+.submitButton:active {
+  background-color: gray;
+  transform: scale(0.98);
+  box-shadow: inset 2px 2px 6px;
+}
+
+/* ---------- OUTPUT ---------- */
+
+.output {
+  width: 90%;
+  max-width: 450px;
+
+  margin: 20px auto;
+
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
